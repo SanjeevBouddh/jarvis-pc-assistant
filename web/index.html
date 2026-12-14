@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J.A.R.V.I.S.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-state="off">
+
+<video id="cam" autoplay playsinline muted></video>
+<div id="shade"></div>
+<canvas id="hands"></canvas>
+
+<div id="core" aria-hidden="true">
+  <svg viewBox="-100 -100 200 200">
+    <circle class="ring r1" r="92" />
+    <circle class="ring r2" r="80" />
+    <circle class="ring r3" r="66" />
+    <circle class="ring r4" r="52" />
+    <circle class="heart" r="30" />
+    <circle class="dot" r="6" />
+  </svg>
+  <div id="core-label">STANDBY</div>
+</div>
+
+<div id="status">
+  <span class="brand">J.A.R.V.I.S.</span>
+  <span id="st-mic" class="chip off">MIC</span>
+  <span id="st-cam" class="chip off">CAMERA</span>
+  <span id="st-hand" class="chip off">HANDS</span>
+  <span id="st-clap" class="chip off">CLAP</span>
+</div>
+
+<div id="stage"></div>
+
+<div id="caption"><div id="cap-you"></div><div id="cap-jarvis"></div></div>
+
+<div id="dock">
+  <button data-tap data-open="clock">Clock</button>
+  <button data-tap data-open="system">System</button>
+  <button data-tap data-open="weather">Weather</button>
+  <button data-tap data-open="timer">Timer</button>
+  <button data-tap data-open="notes">Notes</button>
+  <button data-tap data-open="help">Help</button>
+  <span class="sep"></span>
+  <button data-tap id="btn-mic">Mic on</button>
+  <button data-tap id="btn-clear">Clear</button>
+  <button id="btn-full">Full screen</button>
+</div>
+
+<form id="typebar" autocomplete="off">
+  <input id="typed" placeholder="Or type a command and press Enter" spellcheck="false">
+</form>
+
+<div id="start">
+  <div class="start-box">
+    <h1>J.A.R.V.I.S.</h1>
+    <p>Voice and hand-gesture assistant. Allow the camera and the microphone when the browser asks.</p>
+    <button id="btn-start">Start</button>
+  </div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
